@@ -324,7 +324,7 @@ const K=(id,co,year,col,ic,role,brief,ask,o,head,hy,after,lesson,src)=>({id,co,y
 opts:(r=>o.slice(r).concat(o.slice(0,r)))([...id].reduce((a,ch)=>a+ch.charCodeAt(0),0)%3).map(([t,s,badge,note,real])=>real?{t,s,badge,note,real:true}:{t,s,badge,note}),head,hy,after,lesson,src:'https://en.wikipedia.org/wiki/'+src});
 const G='Our guess: ';
 CASES.push(
-K('xerox','Xerox','1979','#b45309','screen','You run Xerox\'s research lab chiefs',
+K('xerox','Xerox','1979','#b45309','screen','You run Xerox',
 'Your lab has a computer with a mouse and windows on screen. A young company called Apple wants a look, and offers you a chance to buy its shares.','Let Apple look?',
 [['Yes, in return for the shares',4,'Showed the crown jewels','Xerox did this. Apple took the ideas much further.',1],['No, keep it secret',6,'Locked the lab',G+'safer, but the ideas still sit unused.'],['Launch it yourself, fast and cheap',8,'Shipped it first',G+'you could own the personal computer.']],
 'Apple launches the Macintosh','1984',[['1979','Apple staff visit the lab.'],['1981','Xerox sells its own machine, the Star. It is expensive and sells slowly.'],['1984','Apple\'s Macintosh brings the mouse and windows to the public.']],
