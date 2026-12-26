@@ -1,5 +1,0 @@
-<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Verdictly</title><p>Sending…</p>
-<script>
-(async()=>{const out=[];for(const n of ['p1','p2','p3']){const r=await fetch(n+'.jpg');out.push({name:n+'.jpg',blob:await r.blob()})}
-if(window.opener){window.opener.postMessage({verdictlyImgs:out},'https://www.instagram.com');document.body.textContent='Done. You can close this tab.'}})();
-</script>
