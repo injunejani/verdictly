@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Module 7: A real project, start to finish · AI at Work · Verdictly</title>
+<meta name="description" content="Final module of the free AI at Work course: a real AI-assisted project with its real mistakes, the whole course in one minute, your final project and a free certificate.">
+<link rel="icon" href="../icon.png"><link rel="stylesheet" href="../page.css"><link rel="stylesheet" href="learn.css"></head>
+<body><div class="w"><div class="top"><a href="../index.html">Verdict<b>ly</b></a><a class="back" href="index.html">All modules</a></div>
+<article>
+<p class="kick">AI at Work · Module 7 of 7</p>
+<h1>A real project, start to finish</h1>
+<p class="lead">This course was built with AI. Here's how, what went wrong, and your final project.</p>
+<div class="vid noprint"><div class="soon">Video lesson coming soon.<br>You can do the whole lesson below without it.</div></div>
+<h2>How this course was made</h2>
+<p>A clear brief (who it's for, what they need), then AI drafted the scripts, pages, voice and visuals, then facts were checked against sources and every screen was reviewed before going live.</p>
+<h2>Real mistakes, and how they were caught</h2>
+<ul><li>A red arrow sat on a red bar in a short video, so they merged into one shape. Spotted by a person watching.</li>
+<li>A title didn't match what the video taught. Spotted by a person watching.</li>
+<li>A description overstated how much checking had been done. Caught on a careful final re-read and rewritten to be honest.</li></ul>
+<h2>The whole course in one minute</h2>
+<ol class="check"><li><b>Ask well.</b> Who, goal, facts, shape, and keep private data out.</li><li><b>Draft.</b> Let AI start, then add your facts and voice.</li>
+<li><b>Check.</b> Spot, source, sign, and test before you trust.</li><li><b>Own it.</b> Try first, be able to explain it, and let a person sign it off.</li></ol>
+<h2>Your final project</h2>
+<p>Pick one real task from your week (an email, a report or a spreadsheet) and use everything from the course on it. Tick each step below as you go.</p>
+<div class="box" id="proj"></div>
+<h2>Your free certificate</h2>
+<div class="box"><p>When you've ticked every step, add your name (optional) and create your certificate. It's made on your device; your name isn't sent anywhere.</p>
+<label class="fl"><b>Name on certificate</b><input class="fi" id="cname" maxlength="60" placeholder="Your name"></label>
+<button class="btn" id="cbtn" disabled>Create my certificate</button><div id="cert"></div>
+<p class="small">A certificate of completion for a free, self-completed course. It is not an accredited qualification.</p></div>
+<h2 class="noprint">Practice: spot the mistakes in a finished project</h2>
+<div class="box noprint" id="prac"></div>
+<h2 class="noprint">Quick quiz</h2>
+<div class="noprint" id="quiz"></div>
+<h2>Your checklist</h2>
+<div class="box"><p>☐ I asked well (who, goal, facts, shape).<br>☐ I kept private data out.<br>☐ I made it sound like me.<br>☐ I checked every fact.<br>☐ I tested before I trusted.<br>☐ I can explain it, and a person signed it off.</p><p class="small">From the free course AI at Work at verdictly.co.uk/learn</p></div>
+<button class="btn noprint" onclick="window.print()">Print or save the checklist</button>
+<h2>Next</h2>
+<p><a href="index.html">Back to all modules</a></p>
+<p class="small"><a href="ai-6.html">← Module 6</a> · <a href="index.html">All modules</a></p>
+<p class="small">General education, not professional advice. All names, companies and figures in the examples are made up. Always follow your employer's rules on AI and data.</p>
+</article>
+<footer class="pfoot"><a href="../terms.html">Terms</a> · <a href="../privacy.html">Privacy</a> · &copy; 2026 Verdictly</footer>
+</div>
+<script src="learn.js"></script>
+<script>
+tapMark('prac',{"intro": "This AI-assisted update is about to be published. <b>Tap everything a careful reviewer would stop.</b>", "button": "Check my review", "parts": [["Our new course is the best in the world", 1, "An unprovable claim. Cut it or back it up."], ". It has ", ["7 modules", 0, "Correct and checkable."], ", ", ["is fully accredited", 1, "False: it's a free course, not an accredited qualification."], " and takes about ", ["40 minutes in total", 0, "A fair, checkable estimate."], ". ", ["Email jane.doe@example.com for help", 1, "A personal email address shouldn't be published without permission."], "."], "after": "<p>This is the job of the final sign-off: fresh eyes catching what the tool won't flag.</p>"});
+quiz('quiz',[{"q": "What's the last step before publishing AI-assisted work?", "o": ["Publish straight away", "Ask the AI to check itself", "A person reviews it with fresh eyes"], "a": 2, "w": "AI does the work. A person signs it off."}, {"q": "Which part of this course helps you catch made-up numbers?", "o": ["Facts, Voice, Cut", "Spot, Source, Sign", "Try, Compare, Explain"], "a": 1, "w": "Module 1's check for numbers, names, quotes and links."}, {"q": "Which method keeps private data out of AI tools?", "o": ["Strip, Check, Choose", "Plan, Draft, Test, Own", "Who, Goal, Facts, Shape"], "a": 0, "w": "Module 3: strip details, check rules, choose approved tools."}]);
+
+ticks('proj',["Ask well: I wrote a 4-part ask (who, goal, facts, shape).","Privacy: I removed any private details and used an approved tool.","Voice: I added my facts and edited out the fluff.","Check: I did Spot, Source, Sign on every number, name and link.","Test: I tested any formula on rows I could check.","Skills: I tried first and can explain the result.","Sign-off: a person (me or a colleague) reviewed it with fresh eyes."],function(all){document.getElementById('cbtn').disabled=!all});
+document.getElementById('cbtn').onclick=function(){
+ var nm=(document.getElementById('cname').value||'').trim().slice(0,60)||'AI at Work learner';
+ var c=document.createElement('canvas');c.width=1600;c.height=1130;var x=c.getContext('2d');
+ x.fillStyle='#ffffff';x.fillRect(0,0,1600,1130);x.strokeStyle='#5b2ce0';x.lineWidth=14;x.strokeRect(40,40,1520,1050);x.strokeStyle='#1fb89e';x.lineWidth=4;x.strokeRect(70,70,1460,990);
+ x.textAlign='center';x.fillStyle='#5b2ce0';x.font='bold 44px Arial';x.fillText('CERTIFICATE OF COMPLETION',800,220);
+ x.fillStyle='#1d1433';x.font='32px Arial';x.fillText('This is to show that',800,320);
+ x.font='bold 84px Arial';x.fillText(nm,800,440);
+ x.font='32px Arial';x.fillText('completed the free practical course',800,540);
+ x.font='bold 64px Arial';x.fillText('AI at Work: The Real Version',800,640);
+ x.font='28px Arial';x.fillStyle='#3d3358';x.fillText('7 modules · checking facts · writing · data privacy · asking well · real tasks · keeping skills',800,720);
+ var d=new Date();x.fillText('Completed '+d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}),800,800);
+ x.fillStyle='#5b2ce0';x.font='bold 40px Arial';x.fillText('Verdictly Learn  ·  verdictly.co.uk/learn',800,900);
+ x.fillStyle='#6a5f86';x.font='22px Arial';x.fillText('Self-completed online course. Not an accredited qualification.',800,980);
+ var w=document.getElementById('cert');w.innerHTML='';w.appendChild(c);
+ var a=document.createElement('a');a.className='btn';a.textContent='Download certificate';a.download='AI at Work certificate.png';a.href=c.toDataURL('image/png');w.appendChild(a);
+};
+</script>
+</body></html>

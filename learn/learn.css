@@ -35,3 +35,13 @@
 .small{font-size:14px;color:#6a5f86}
 @media print{body{background:#fff}.top,.pfoot,.noprint{display:none!important}article{box-shadow:none;padding:0}.printme{display:block!important}}
 [hidden]{display:none!important}
+.srow{border:2px solid #e6e0f5;border-radius:14px;padding:10px 12px;margin:8px 0}
+.srow.right{border-color:#2aa55a;background:#effbf3}.srow.wrong{border-color:#e05252;background:#fff1f1}
+.stxt{display:block;margin-bottom:6px}
+.sbtns{display:flex;gap:8px}
+.sb{border:2px solid #d9d0f3;background:#fff;border-radius:999px;padding:6px 14px;font:800 15px Nunito,sans-serif;cursor:pointer;color:#3d3358}
+.sb.on{background:#5b2ce0;border-color:#5b2ce0;color:#fff}
+.fl{display:block;margin:10px 0}.fl b{display:block;margin-bottom:4px}
+.fi{width:100%;border:2px solid #e6e0f5;border-radius:12px;padding:10px;font:600 16px Nunito,sans-serif;resize:vertical}
+.tk{display:flex;gap:10px;align-items:flex-start;margin:10px 0;cursor:pointer}.tk input{width:22px;height:22px;margin-top:3px;accent-color:#5b2ce0}
+#cert canvas{width:100%;height:auto;border-radius:12px;border:2px solid #e6e0f5;margin-top:10px}
