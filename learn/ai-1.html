@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Module 1: When AI is wrong · AI at Work · Verdictly</title>
+<meta name="description" content="Free lesson: why AI tools make up numbers and sources, where they go wrong most, and the 3-step check (Spot, Source, Sign) to catch it. With a practice exercise and printable checklist.">
+<link rel="icon" href="../icon.png"><link rel="stylesheet" href="../page.css"><link rel="stylesheet" href="learn.css"></head>
+<body><div class="w"><div class="top"><a href="../index.html">Verdict<b>ly</b></a><a class="back" href="index.html">All modules</a></div>
+<article>
+<p class="kick">AI at Work · Module 1 of 7</p>
+<h1>When AI is wrong</h1>
+<p class="lead">AI tools can write a perfect-looking answer with a wrong number or a source that doesn't exist. Here's how to catch it in about two minutes.</p>
+
+<div class="vid noprint" id="vid"><div class="soon">Video lesson coming soon.<br>You can do the whole lesson below without it.</div></div>
+
+<h2>Why it happens</h2>
+<p>Chat-style AI tools write by predicting the most likely next word. Most of the time the likely answer is also the right one. But the tool usually isn't looking the fact up, it's writing what sounds right, and it sounds just as confident when it's wrong.</p>
+
+<h2>The 3 danger zones</h2>
+<ul>
+<li><b>Numbers:</b> exact figures, dates and percentages. Small errors look believable.</li>
+<li><b>Sources:</b> quotes, links, studies and page numbers. Sometimes they are made up completely.</li>
+<li><b>Recent or local facts:</b> new events, new rules, or anything about your own company that the tool may not know.</li>
+</ul>
+
+<h2 class="noprint">Practice: spot the fake</h2>
+<div class="box noprint" id="ex">
+<p>An AI tool wrote this summary for a made-up company. <b>Tap every part you'd check before sending it.</b></p>
+<div class="ai" id="ai">Northgate Tools sold <button class="claim" data-w="0">£2.4m</button> in Q3, <button class="claim" data-w="1">up 14% on Q2</button>. Growth was led by <button class="claim" data-w="0">the North region</button>, where <button class="claim" data-w="1">manager Priya Shah</button> said <button class="claim" data-w="1">“our new trade counter changed everything”</button>. Returns fell for <button class="claim" data-w="0">the third month in a row</button>. According to <button class="claim" data-w="1">the UK Hardware Report 2026, page 12</button>, the wider market grew <button class="claim" data-w="2">3%</button>.</div>
+<button class="btn" id="go">Check against the real file</button><button class="btn ghost" id="again" hidden>Try again</button>
+<div class="res" id="res" aria-live="polite"></div>
+</div>
+
+<h2>The 3-step check</h2>
+<ol class="check">
+<li><b>Spot.</b> Mark every number, name, date, quote and link in the answer.</li>
+<li><b>Source.</b> Check each one yourself at the original source. Open the link. Find the figure in the real file.</li>
+<li><b>Sign.</b> Only send what you'd happily defend out loud. If you can't confirm something, remove it or say it's unconfirmed.</li>
+</ol>
+
+<h2>3 tips that make checking faster</h2>
+<ul>
+<li><b>Feed it.</b> Give the tool your own document or data, so it works from real facts instead of guessing. Only do this if you're allowed to share that information.</li>
+<li><b>Ask it.</b> "Which parts of this are you least sure about?" is a useful hint, but never proof.</li>
+<li><b>Open it.</b> Click every link it gives you. A link can look completely real and lead nowhere.</li>
+</ul>
+
+<h2 class="noprint">Quick quiz</h2>
+<div class="noprint" id="quiz"></div>
+
+<h2>Your checklist</h2>
+<div class="box">
+<p><b>Before I send anything AI helped with:</b></p>
+<p>☐ I marked every number, name, date, quote and link.<br>☐ I checked each one at the original source.<br>☐ I opened every link myself.<br>☐ I removed or flagged anything I couldn't confirm.<br>☐ I'd be happy to defend every line out loud.<br>☐ I followed my employer's rules on AI and data.</p>
+<p class="small">Spot · Source · Sign. From the free course AI at Work at verdictly.co.uk/learn</p>
+</div>
+<button class="btn noprint" onclick="window.print()">Print or save the checklist</button>
+
+<h2>Next</h2>
+<p>Module 2, <b>Stop sounding like AI</b>, is coming soon. <a href="index.html">See all modules</a>.</p>
+<p class="small">General education, not professional advice. Northgate Tools and all figures above are made up for practice. Always follow your employer's AI rules and never paste in confidential information unless you're allowed to.</p>
+</article>
+<footer class="pfoot"><a href="../terms.html">Terms</a> · <a href="../privacy.html">Privacy</a> · &copy; 2026 Verdictly</footer>
+</div>
+<script>
+(function(){
+var cl=[].slice.call(document.querySelectorAll('.claim')),res=document.getElementById('res'),go=document.getElementById('go'),ag=document.getElementById('again'),done=false;
+var notes=["£2.4m matches the sales file.","Wrong: the file says sales rose 4%, not 14%.","The North region did lead growth. Correct.","Wrong: the North manager is Daniel Shah. AI mixed up the name.","Made up: there's no record of this quote anywhere.","Correct: returns fell three months running.","Made up: this report doesn't exist, so there's no page 12.","Can't confirm: with no real source, this 3% can't be checked. Remove it or flag it."];
+cl.forEach(function(b){b.addEventListener('click',function(){if(!done)b.classList.toggle('picked')})});
+go.addEventListener('click',function(){
+ if(done)return;done=true;var bad=0,caught=0,miss=[];
+ cl.forEach(function(b,i){var w=b.getAttribute('data-w')!=='0';if(w){bad++;if(b.classList.contains('picked'))caught++;else miss.push(i)}b.classList.remove('picked');b.classList.add(w?'bad':'ok')});
+ var h='<p>You caught <b>'+caught+' of '+bad+'</b> problems.</p>';
+ h+=caught===bad?'<p>Excellent. Every risky part checked.</p>':'<p>The ones you missed would have gone to your manager.</p>';
+ h+='<ul>'+cl.map(function(b,i){return '<li>'+(b.classList.contains('bad')?'❌ ':'✅ ')+notes[i]+'</li>'}).join('')+'</ul>';
+ h+='<p>Notice: 5 of 8 facts were wrong or unconfirmable, yet the summary looked perfect. That\'s why you check every number, name, quote and source.</p>';
+ res.innerHTML=h;go.hidden=true;ag.hidden=false;
+});
+ag.addEventListener('click',function(){done=false;res.innerHTML='';cl.forEach(function(b){b.className='claim'});go.hidden=false;ag.hidden=true});
+
+var Q=[
+ {q:"Your AI-written report is due in 10 minutes. What's the best move?",o:["Send it as it is. It looks professional.","Delete every number and source, just to be safe.","Check the numbers and sources against the real file, then send."],a:2,w:"Checking only the risky parts keeps what's useful and catches costly mistakes, in about two minutes."},
+ {q:"The AI gives you a link to a study. What do you do?",o:["Trust it. A link means it's real.","Open it and check the study says what the AI claims.","Ask the AI if the link is real."],a:1,w:"Links can look completely real and lead nowhere, or say something different. Asking the AI isn't proof."},
+ {q:"Which of these is the AI most likely to get wrong?",o:["A general explanation of what a budget is.","The exact percentage your sales grew last quarter.","A friendly way to start an email."],a:1,w:"Exact numbers, dates and facts about your own company are danger zones. Check them every time."}
+];
+var qz=document.getElementById('quiz');
+Q.forEach(function(it,qi){
+ var d=document.createElement('div');d.className='q';d.innerHTML='<h3>'+(qi+1)+'. '+it.q+'</h3>';
+ it.o.forEach(function(t,oi){var b=document.createElement('button');b.className='opt';b.innerHTML='<b>'+'ABC'[oi]+'</b>'+t;
+  b.addEventListener('click',function(){if(d.dataset.done)return;d.dataset.done=1;b.classList.add(oi===it.a?'right':'wrong');d.querySelectorAll('.opt')[it.a].classList.add('right');wy.style.display='block'});d.appendChild(b)});
+ var wy=document.createElement('p');wy.className='why';wy.textContent=it.w;d.appendChild(wy);qz.appendChild(d);
+});
+})();
+</script>
+</body></html>
