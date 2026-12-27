@@ -1,3 +1,10 @@
 nokia
 kodak
 blockbuster
+apple
+lego
+youtube
+newcoke
+insta
+yahoo
+prime
